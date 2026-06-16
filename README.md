@@ -45,11 +45,11 @@ class AyushPallav:
         self.role        = "AI/ML Engineer"
         self.focus       = ["Computer Vision", "Deep Learning", "Neural Networks"]
         self.stack       = ["Python", "PyTorch", "TensorFlow", "YOLOv8", "OpenCV"]
-        self.currently   = "Building V2X Animal Detection System 🐘"
+        self.currently   = "Building V2X Animal Detection System ðŸ˜"
         self.open_source = True  # Always open to contribute!
     
     def say_hi(self):
-        print("Thanks for visiting! Let's build something amazing together 🚀")
+        print("Thanks for visiting! Let's build something amazing together ðŸš€")
 
 me = AyushPallav()
 me.say_hi()
@@ -59,7 +59,7 @@ me.say_hi()
 
 <!-- Tech Stack -->
 <div align="center">
-<h2>⚡ TECH ARSENAL</h2>
+<h2>âš¡ TECH ARSENAL</h2>
 
 **Languages**
 
@@ -91,13 +91,13 @@ me.say_hi()
 
 <!-- Featured Projects -->
 <div align="center">
-<h2>🚀 FEATURED PROJECTS</h2>
+<h2>ðŸš€ FEATURED PROJECTS</h2>
 </div>
 
 <table align="center">
   <tr>
     <td width="50%">
-      <h3 align="center">🐘 V2X Animal Detection System</h3>
+      <h3 align="center">ðŸ˜ V2X Animal Detection System</h3>
       <p align="center">
         <img src="https://img.shields.io/badge/YOLOv8-FF6F00?style=flat-square&logo=opencv&logoColor=white"/>
         <img src="https://img.shields.io/badge/V2X-00f5ff?style=flat-square"/>
@@ -111,7 +111,7 @@ me.say_hi()
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">🧠 Dynamic Weight Pruning</h3>
+      <h3 align="center">ðŸ§  Dynamic Weight Pruning</h3>
       <p align="center">
         <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
         <img src="https://img.shields.io/badge/Neural%20Networks-bf00ff?style=flat-square"/>
@@ -126,7 +126,7 @@ me.say_hi()
   </tr>
   <tr>
     <td width="50%">
-      <h3 align="center">🩺 Parkinson's Detection App</h3>
+      <h3 align="center">ðŸ©º Parkinson's Detection App</h3>
       <p align="center">
         <img src="https://img.shields.io/badge/ML-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
         <img src="https://img.shields.io/badge/Healthcare-00b4d8?style=flat-square"/>
@@ -139,7 +139,7 @@ me.say_hi()
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">🎓 AdmitAI</h3>
+      <h3 align="center">ðŸŽ“ AdmitAI</h3>
       <p align="center">
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
@@ -159,7 +159,7 @@ me.say_hi()
 
 <!-- GitHub Stats -->
 <div align="center">
-<h2>📊 GITHUB STATS</h2>
+<h2>ðŸ“Š GITHUB STATS</h2>
 
 <img src="https://github-readme-stats.vercel.app/api?username=AYUSHPALLAV1&show_icons=true&theme=radical&bg_color=0d0d0d&title_color=00f5ff&text_color=ffffff&icon_color=bf00ff&border_color=1a0533&hide_border=false&count_private=true" height="180" alt="GitHub Stats"/>
 &nbsp;&nbsp;
@@ -180,11 +180,11 @@ me.say_hi()
 
 <!-- Open Source -->
 <div align="center">
-<h2>🌐 OPEN SOURCE CONTRIBUTIONS</h2>
+<h2>ðŸŒ OPEN SOURCE CONTRIBUTIONS</h2>
 
 [![jc](https://img.shields.io/badge/kellyjonbrazil%2Fjc-Merged%20PR%20%23710%20|%20upsc%20parser-00f5ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0d0d)](https://github.com/kellyjonbrazil/jc/pull/710)
 
-*Contributing to tools used by thousands of developers worldwide* 🚀
+*Contributing to tools used by thousands of developers worldwide* ðŸš€
 
 </div>
 
@@ -192,15 +192,15 @@ me.say_hi()
 
 <!-- Currently Working On -->
 <div align="center">
-<h2>🔭 CURRENTLY BUILDING</h2>
+<h2>ðŸ”­ CURRENTLY BUILDING</h2>
 
 ```
-┌─────────────────────────────────────────────────────────────────┐
-│  🐘  V2X Animal Detection  →  Real-time CV on forest highways   │
-│  🔬  Neural Pruning Research  →  Efficient sparse networks      │
-│  🌐  Open Source Contributions  →  jc CLI tool (PR #710)        │
-│  🩺  Medical AI  →  Accessible diagnostics for everyone         │
-└─────────────────────────────────────────────────────────────────┘
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚  ðŸ˜  V2X Animal Detection  â†’  Real-time CV on forest highways   â”‚
+â”‚  ðŸ”¬  Neural Pruning Research  â†’  Efficient sparse networks      â”‚
+â”‚  ðŸŒ  Open Source Contributions  â†’  jc CLI tool (PR #710)        â”‚
+â”‚  ðŸ©º  Medical AI  â†’  Accessible diagnostics for everyone         â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
 ```
 
 </div>
@@ -211,5 +211,5 @@ me.say_hi()
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a2e,50:1a0533,100:0d0d0d&height=120&section=footer&text=Let's%20Build%20the%20Future%20Together&fontSize=20&fontColor=00f5ff&animation=fadeIn&fontAlignY=65" width="100%"/>
 
 <div align="center">
-<sub>⚡ Powered by curiosity, built with Python, driven by impact ⚡</sub>
+<sub>âš¡ Powered by curiosity, built with Python, driven by impact âš¡</sub>
 </div>
